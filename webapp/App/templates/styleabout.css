@@ -1,0 +1,25 @@
+nav{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+.la{
+    display: inline-block;
+    margin-left: 50px;
+    gap: 50px;
+}
+h1{
+    text-align: center;
+    margin-top: 10px;
+    background-color:lightcoral;
+}
+.body{
+ margin: 0;
+    height: 100vh;
+    display: flex;
+    background-color:#c74a20;
+}
+*{
+    background-color:rgb(231, 227, 227);
+    justify-content: space-around;
+}

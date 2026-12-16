@@ -1,0 +1,54 @@
+ul{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+} 
+ .sunrise{
+    display: flex;
+    gap: 40px;
+ }
+
+div{
+    gap: 40px;
+}
+div{
+    gap: 40px;
+}
+.c{
+    text-align: center;
+}
+.d{
+    text-align: center;
+}
+.e{
+    text-align: center;
+}
+.f{
+    text-align: center;
+}
+.g{
+    text-align: center;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+form{
+    width: 600px;
+    margin: auto;
+}
+label{
+    display: inline-block;
+    width: 180px;
+    text-align: center;
+    margin-right: 10px;
+}
+input[type="radio"]{
+    width: auto;
+    margin-left: 10px;
+}
+
+
+
+       

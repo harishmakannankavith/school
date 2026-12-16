@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+} 
+
+nav{ 
+    display: flex;
+   gap: 20px;
+    align-items: center;
+    padding: 15px 50px;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+}
+.sunrise{
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+ul{
+    display: flex;
+    list-style: none;
+}
+ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+nav button{
+    padding: 10px 20px;
+    background-color: orange;
+    border: none;
+    color: white;
+    padding: 60px;
+}
+.hero{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #70afa1;
+    color: white;
+    padding:60px;
+}
+.content h1{
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.content button{
+    padding: 12px 25px;
+    margin-right: 10px;
+    border: none;
+    background: orange;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.image img{
+    width:400px;
+}
+.title{
+    text-align: center;
+    margin: 30px;
+}
+.modules{
+    width: 20px;
+    height: 120px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    text-align: center;
+    padding: 20px;
+}
+.card{
+    width:220px;
+    height: 120p;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+
+footer{
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+div{
+    gap: 40px;
+}
+
+
+
+ 
